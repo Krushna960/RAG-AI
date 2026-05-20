@@ -1,0 +1,5 @@
+Video Title: Forms
+Video Number: 7  
+Timestamp: 161.0 - 164.0  
+
+Explanation: The form tag in HTML is used to create a form where users can enter data that will be sent to a server for processing. It's a crucial element in web development, allowing users to interact with web applications and submit information electronically.
