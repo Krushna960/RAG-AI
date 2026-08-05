@@ -117,7 +117,7 @@ with open("prompt.txt", "w", encoding="utf-8") as f:
 
 result = inference(prompt)
 
-response = inference(prompt)["response"]
+response = result["response"]
 print(response)
 
 # response = inference_openai(prompt)

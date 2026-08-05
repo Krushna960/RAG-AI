@@ -1,5 +1,6 @@
-Video Title: Forms
-Video Number: 7  
-Timestamp: 161.0 - 164.0  
+Video Title: Forms and input tags in HTML
+Video Number: 7
+Timestamp: 0:00 - 31:00
 
-Explanation: The form tag in HTML is used to create a form where users can enter data that will be sent to a server for processing. It's a crucial element in web development, allowing users to interact with web applications and submit information electronically.
+Explanation: 
+In this video, we learn about forms and input tags in HTML. A form is used for websites to submit data from client to server. We can add various input tags like text, date, name, phone number, age, etc., inside the form to collect user information.
